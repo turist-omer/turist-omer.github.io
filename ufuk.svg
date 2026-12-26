@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" preserveAspectRatio="none"><defs>
+<radialGradient id="h" gradientUnits="userSpaceOnUse" cx="600" cy="3100" r="3100"><stop offset=".968" stop-color="#4aa8ff" stop-opacity=".55"/><stop offset=".981" stop-color="#4aa8ff" stop-opacity=".14"/><stop offset="1" stop-color="#4aa8ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="y" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d5f9e"/><stop offset=".3" stop-color="#0f2f54"/><stop offset="1" stop-color="#0b0e15"/></linearGradient></defs>
+<rect width="1200" height="200" fill="url(#h)"/><clipPath id="c"><circle cx="600" cy="3100" r="3000"/></clipPath><rect y="100" width="1200" height="100" fill="url(#y)" clip-path="url(#c)"/><circle cx="600" cy="3100" r="3000" fill="none" stroke="#d5edff" stroke-width="2"/></svg>

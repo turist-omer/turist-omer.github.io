@@ -1,0 +1,54 @@
+*{box-sizing:border-box;min-width:0}html{height:100%}
+body{margin:0;min-height:100%;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:17px/1.65 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+main{flex:1}a{color:inherit;text-underline-offset:4px}a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+header,.band,footer{padding-inline:max(5vw,20px)}
+header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:14px}
+header a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}header a:hover,header [aria-current]{text-decoration:underline}
+.ad{font-weight:700;font-size:21px}nav{display:flex;gap:22px}
+.hero{background:var(--hero);color:var(--on)}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.giris{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px clamp(32px,6vw,96px);align-items:center;padding-block:clamp(24px,4vw,56px) clamp(32px,5vw,72px)}
+.giris p{margin:18px 0 0;max-width:44ch}.takvim h2{margin:0 0 12px;font-size:20px}
+.gunler{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}.gunler span{font-size:14px}
+.gunler i,.gunler a{font-style:normal;aspect-ratio:1.15;padding:6px 9px;border-radius:6px;background:#f0623f;line-height:1.3}.gunler .bos{background:none}
+.gunler a{background:var(--on);color:#fff;font-weight:700;text-decoration:none}.gunler a:hover{background:#fff;color:var(--on)}
+.konular{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}button{font:inherit;font-size:16px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:6px;background:none;color:inherit;cursor:pointer}button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button:focus-visible{outline:3px solid var(--hero);outline-offset:2px}
+.yazi[hidden]{display:none}.yazi:target{background:light-dark(#ffe9e3,#33201f)}
+.grafik{margin:0;padding-top:28px}.cubuk{display:flex;align-items:flex-end;gap:clamp(2px,.4vw,6px);height:clamp(190px,36vh,360px)}
+.cubuk i{flex:1;background:var(--on);border-radius:3px 3px 0 0}.cubuk i.z{background:#fff}
+.eksen{display:flex;justify-content:space-between;font-size:14px;padding-block:8px}
+figcaption{font-size:14px;padding-bottom:22px;max-width:75ch}
+.liste{padding-block:clamp(36px,5vw,72px)}h2{line-height:1.2;letter-spacing:-.01em}
+.liste>h2{margin:0 0 12px;font-size:28px}
+.yazi{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,1fr);gap:6px 32px;padding-block:24px;border-top:1px solid var(--line);text-decoration:none}
+.yazi b{font-size:22px;line-height:1.25}.yazi:hover b{text-decoration:underline}.yazi time,.yazi span{color:var(--soft)}
+.bas{padding-block:clamp(28px,5vw,72px)}.bas p{margin:14px 0 0}
+article{max-width:680px;padding-block:clamp(28px,4vw,56px)}article h2{font-size:25px;margin:1.7em 0 .4em}article li{margin:.4em 0}article>p:first-child{font-size:20px;line-height:1.5;margin-top:0}
+.geri{display:inline-block;margin-top:28px;font-weight:600}
+footer{border-top:1px solid var(--line);padding-block:22px;color:var(--soft);font-size:15px}
+@media(max-width:720px){.giris,.yazi{grid-template-columns:minmax(0,1fr)}.cubuk{gap:2px}}
+h1{font-size:clamp(32px,4.2vw,46px);line-height:1.14;letter-spacing:-.015em}
+.yazi b{font-size:20px}
+.gunler i{background:var(--kutu)}.gunler .bos{background:none}
+.gunler a{background:var(--vurgu);color:#fff}.gunler a:hover{background:var(--on);color:var(--hero)}
+.cubuk i{background:var(--on);opacity:1}.cubuk i.z{background:var(--vurgu)}
+.giris p a,.geri,article a{color:var(--vurgu)}
+button[aria-pressed=true]{background:var(--on);color:var(--bg);border-color:var(--on)}
+.yazi:target{background:var(--sec)}
+/* Uzay */
+:root{color-scheme:dark;--bg:#0b0e15;--ink:#eef1f7;--soft:#a5aec0;--line:#252b38;--hero:transparent;--on:#f4f6fb;--vurgu:#ff9a6b;--sec:#171d29}
+body{background:#05060a url(yildizlar.svg) center top;font-family:Lora,Georgia,serif;font-size:18px}
+h1,h2,.ad,.yazi b{font-weight:600}h1{letter-spacing:-.01em}
+.liste,.band:has(article),footer{background:var(--bg)}
+.giris,.bas:not(:has(+.grafik)){padding-bottom:clamp(120px,17vw,230px);background:url(ufuk.svg) center bottom/100% clamp(100px,15vw,200px) no-repeat}
+.liste{padding-top:20px}
+.gezegen{display:block;width:clamp(150px,17vw,220px);margin:0 0 14px -10px}
+.gunler{gap:8px}.gunler span{text-align:center;color:var(--soft)}
+.gunler i,.gunler a{aspect-ratio:1;border-radius:50%;padding:0;display:grid;place-items:center;font-size:16px;width:100%;max-width:54px;justify-self:center}
+.gunler i{background:none;border:1px solid #3a4356;color:#b4bdce}.gunler .bos{border:0}
+.gunler a{background:radial-gradient(circle at 32% 28%,#ffe0c8,#f58a58 52%,#b8472f);color:#1c0a08}.gunler a:hover{background:#fff;color:#1c0a08}
+.giris p a{color:var(--vurgu)}button{border-radius:22px;border-color:#3a4356}button[aria-pressed=true]{color:#0b0e15}
+.cubuk i{background:#7fbfff}
+article{font-size:19px;line-height:1.7}article>p:first-child{font-size:21px}
+#gok{position:fixed;inset:0;z-index:-1;pointer-events:none}
+body.canli{background-image:none}
