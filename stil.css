@@ -42,7 +42,6 @@ h1,h2,.ad,.yazi b{font-weight:600}h1{letter-spacing:-.01em}
 .liste,.band:has(article),footer{background:var(--bg)}
 .giris,.bas:not(:has(+.grafik)){padding-bottom:clamp(120px,17vw,230px);background:url(ufuk.svg) center bottom/100% clamp(100px,15vw,200px) no-repeat}
 .liste{padding-top:20px}
-.gezegen{display:block;width:clamp(150px,17vw,220px);margin:0 0 14px -10px}
 .gunler{gap:8px}.gunler span{text-align:center;color:var(--soft)}
 .gunler i,.gunler a{aspect-ratio:1;border-radius:50%;padding:0;display:grid;place-items:center;font-size:16px;width:100%;max-width:54px;justify-self:center}
 .gunler i{background:none;border:1px solid #3a4356;color:#b4bdce}.gunler .bos{border:0}
@@ -53,3 +52,4 @@ article{font-size:19px;line-height:1.7}article>p:first-child{font-size:21px}
 #gok{position:fixed;inset:0;z-index:-1;pointer-events:none}
 body.canli{background-image:none}
 .ad{gap:12px;font-size:23px}.ad img{display:block;width:60px;height:60px}header{padding-block:10px}@media(max-width:720px){header{gap:12px}.ad{gap:8px;font-size:18px;white-space:nowrap}.ad img{width:46px;height:46px}nav{gap:14px;font-size:16px}}
+.hero h1.neon{margin:0 0 12px;line-height:0}.neon img{display:block;width:min(100%,460px);height:auto;margin-left:-14px}
