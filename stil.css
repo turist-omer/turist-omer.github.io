@@ -53,3 +53,13 @@ article{font-size:19px;line-height:1.7}article>p:first-child{font-size:21px}
 body.canli{background-image:none}
 .ad{gap:12px;font-size:23px}.ad img{display:block;width:60px;height:60px}header{padding-block:10px}@media(max-width:720px){header{gap:12px}.ad{gap:8px;font-size:18px;white-space:nowrap}.ad img{width:46px;height:46px}nav{gap:14px;font-size:16px}}
 .hero h1.neon{margin:0 0 12px;line-height:0}.neon img{display:block;width:min(100%,460px);height:auto;margin-left:-14px}
+:root{--vurgu:#a9d3ff}.cubuk i.z{background:#fff}
+.ad{font-family:Urbanist,sans-serif;font-weight:300;font-size:27px;letter-spacing:.02em;color:#ffe6d3}header a.ad:hover{text-decoration:none;color:#fff}
+.son{display:inline-block;margin-top:26px;font-family:Urbanist,sans-serif;text-decoration:none;color:var(--vurgu)}.son small{display:block;font-size:16px;font-weight:400;color:var(--soft)}.son span{font-size:25px;font-weight:300;line-height:1.35}.son i{display:inline-block;font-style:normal;transition:transform .2s}.son:hover{color:#fff}.son:hover small{color:var(--soft)}.son:hover i{transform:translateX(6px)}
+.geri{text-decoration:none}.geri:hover{color:#fff}article p a,article li a{text-decoration-thickness:1px}
+@media(max-width:720px){.ad{font-size:20px}.son span{font-size:22px}}@media(prefers-reduced-motion:reduce){.son i{transition:none}}
+nav{gap:30px;font-family:Urbanist,sans-serif;font-size:20px;font-weight:300}nav a{color:#c3ccdb;transition:color .2s,text-shadow .2s}header nav a:hover,header nav [aria-current]{text-decoration:none;color:#a9d3ff}header nav a:hover{color:#fff;text-shadow:0 0 14px #8ec5ff}
+html{scroll-behavior:smooth}@media(max-width:720px){nav{gap:14px;font-size:17px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}nav a{transition:none}}
+.takvim h2,.liste>h2{font-family:Urbanist,sans-serif;font-weight:300;letter-spacing:.01em;color:#ffe6d3}.takvim h2{font-size:27px}.liste>h2{font-size:34px}
+.yazi b{font-family:Urbanist,sans-serif;font-weight:300;font-size:25px;line-height:1.3;color:var(--vurgu);transition:color .2s}.yazi b i{display:inline-block;font-style:normal;transition:transform .2s}.yazi:hover b{text-decoration:none;color:#fff}.yazi:hover b i{transform:translateX(6px)}
+@media(max-width:720px){.yazi b{font-size:22px}}@media(prefers-reduced-motion:reduce){.yazi b,.yazi b i{transition:none}}
