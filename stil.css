@@ -52,3 +52,4 @@ h1,h2,.ad,.yazi b{font-weight:600}h1{letter-spacing:-.01em}
 article{font-size:19px;line-height:1.7}article>p:first-child{font-size:21px}
 #gok{position:fixed;inset:0;z-index:-1;pointer-events:none}
 body.canli{background-image:none}
+.ad{gap:12px;font-size:23px}.ad img{display:block;width:60px;height:60px}header{padding-block:10px}@media(max-width:720px){header{gap:12px}.ad{gap:8px;font-size:18px;white-space:nowrap}.ad img{width:46px;height:46px}nav{gap:14px;font-size:16px}}
